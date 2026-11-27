@@ -289,7 +289,7 @@ form.addEventListener("submit", (event) => {
     dataType: "json",
     success(data) {
       if (!displayRoutingResult(data))
-        location.href = "https://status2.octubre.org.ar";
+        location.href = "https://status.octubre.org.ar";
     },
     error() {
       showStatus(
